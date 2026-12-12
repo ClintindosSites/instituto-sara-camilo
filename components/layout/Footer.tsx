@@ -48,7 +48,7 @@ const navigationLinks = [
   { label: "Sobre nós", href: "/#sobre-nos" },
   { label: "Nossa estrutura", href: "/#estrutura" },
   { label: "Depoimentos", href: "/#depoimentos" },
-  { label: "Matrículas 2027", href: "/matriculas" },
+  { label: "Matrículas 2027", href: "/matricula-2027" },
   { label: "Perguntas frequentes", href: "/#faq" },
   { label: "Contato", href: "/#localizacao" },
 ];
@@ -245,7 +245,7 @@ export default function Footer() {
           </div>
 
           <Link
-            href="/matriculas"
+            href="/matricula-2027"
             className="group inline-flex min-h-14 w-full shrink-0 items-center justify-center gap-3 rounded-full bg-secondary px-7 py-4 font-heading text-base font-semibold text-navy shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-secondary-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto motion-reduce:transform-none"
           >
             Matricule seu filho
