@@ -200,7 +200,7 @@ export default function Testimonials() {
             className="font-heading text-[clamp(2.5rem,5vw,4.5rem)] font-bold leading-tight tracking-tight"
           >
             Quem confia,{" "}
-            <span className="relative inline-block text-secondary">
+            <span className="relative inline-block text-white">
               recomenda!
               <svg
                 aria-hidden="true"

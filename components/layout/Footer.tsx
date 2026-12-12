@@ -1,5 +1,3 @@
-"use cache";
-
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -280,7 +278,7 @@ export default function Footer() {
             >
               <div className="relative h-44 w-52 sm:h-48 sm:w-56">
                 <Image
-                  src="/images/logo-orange-white.webp"
+                  src="/images/logo-white.webp"
                   alt="Instituto Educacional Sara Camilo — 30 anos"
                   fill
                   sizes="(max-width: 640px) 208px, 224px"

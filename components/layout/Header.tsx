@@ -209,7 +209,7 @@ export default function Header() {
         <div className="bg-navy text-white">
           <div className="container-site flex min-h-10 items-center justify-center gap-4 py-2 md:justify-between">
             <Link
-              href="/matriculas"
+              href="/matricula-2027"
               className="group flex items-center gap-2 text-xs font-medium sm:text-sm"
             >
               <GraduationCap size={18} className="shrink-0 text-secondary" />
@@ -300,11 +300,11 @@ export default function Header() {
               {/* CTA DESKTOP */}
 
               <Link
-                href="/matriculas"
-                className="group hidden items-center gap-2 rounded-full bg-secondary px-5 py-3.5 text-sm font-semibold text-navy transition-all hover:bg-secondary-hover hover:shadow-lg xl:inline-flex"
+                href="/matricula-2027"
+                className="group hidden items-center gap-2 rounded-full bg-secondary px-5 py-3.5 text-sm font-semibold text-white transition-all hover:bg-secondary-hover hover:shadow-lg xl:inline-flex"
               >
                 <CalendarDays size={18} />
-                Agende uma visita
+                Matrículas para 2027
                 <ArrowRight
                   size={17}
                   className="transition-transform group-hover:translate-x-1"
@@ -314,11 +314,11 @@ export default function Header() {
               {/* CTA MOBILE */}
 
               <Link
-                href="/matriculas"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-4 py-3 text-xs font-semibold text-navy transition-colors hover:bg-secondary-hover sm:px-5 sm:text-sm xl:hidden"
+                href="/matricula-2027"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-secondary px-4 py-3 text-xs font-semibold text-white transition-colors hover:bg-secondary-hover sm:px-5 sm:text-sm xl:hidden"
               >
                 <CalendarDays size={16} className="hidden sm:block" />
-                Matrículas
+                Matrículas para 2027
               </Link>
 
               {/* MENU HAMBÚRGUER */}
@@ -524,11 +524,11 @@ export default function Header() {
                       </p>
 
                       <Link
-                        href="/matriculas"
+                        href="/matricula-2027"
                         onClick={closeMenu}
-                        className="mt-5 flex items-center justify-center gap-2 rounded-full bg-secondary px-4 py-3.5 text-sm font-semibold text-navy transition-colors hover:bg-secondary-hover"
+                        className="mt-5 flex items-center justify-center gap-2 rounded-full bg-secondary px-4 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-secondary-hover"
                       >
-                        Agende uma visita
+                        Matrículas para 2027
                         <ArrowRight size={18} />
                       </Link>
                     </div>

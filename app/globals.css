@@ -258,3 +258,34 @@ img {
   background: var(--accent);
   border-radius: 20px;
 }
+
+/* ==========================================
+   ANIMAÇÕES — MATRÍCULAS 2027
+========================================== */
+
+@keyframes enrollment-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.enrollment-reveal {
+  animation: enrollment-reveal 0.7s ease-out both;
+}
+
+.enrollment-reveal-delay {
+  animation: enrollment-reveal 0.7s ease-out 0.15s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enrollment-reveal,
+  .enrollment-reveal-delay {
+    animation: none;
+  }
+}
