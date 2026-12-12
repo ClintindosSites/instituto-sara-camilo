@@ -1,26 +1,260 @@
 @import "tailwindcss";
 
+/* ==========================================
+   IDENTIDADE VISUAL — INSTITUTO SARA CAMILO
+========================================== */
+
 :root {
+  --primary: #133e7c;
+  --secondary: #ff6a00;
+  --accent: #00b2e3;
+
+  --navy: #041640;
+  --surface: #e6f6fd;
+
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #133e7c;
+
+  --muted: #64748b;
+  --border: #dbe5f0;
+
+  --primary-hover: #0e3063;
+  --secondary-hover: #e65f00;
+  --accent-hover: #009bc7;
 }
+
+/* ==========================================
+   TAILWIND CSS V4
+========================================== */
 
 @theme inline {
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+
+  --color-navy: var(--navy);
+  --color-surface: var(--surface);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary-hover: var(--secondary-hover);
+  --color-accent-hover: var(--accent-hover);
+
+  --font-sans: var(--font-poppins);
+  --font-heading: var(--font-fredoka);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ==========================================
+   CONFIGURAÇÕES GLOBAIS
+========================================== */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 150px;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-fredoka), sans-serif;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ==========================================
+   SELEÇÃO DE TEXTO
+========================================== */
+
+::selection {
+  background-color: var(--secondary);
+  color: var(--navy);
+}
+
+/* ==========================================
+   ACESSIBILIDADE
+========================================== */
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--secondary);
+}
+
+/* ==========================================
+   CLASSES REUTILIZÁVEIS
+========================================== */
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-28;
+  }
+
+  .section-title {
+    @apply font-heading text-3xl font-semibold
+      leading-tight md:text-4xl lg:text-5xl;
+  }
+
+  .section-description {
+    @apply text-base leading-relaxed
+      text-muted md:text-lg;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center
+      gap-2 rounded-full bg-secondary px-7 py-4
+      font-semibold text-navy transition-all
+      duration-300 hover:-translate-y-1
+      hover:bg-secondary-hover hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center
+      gap-2 rounded-full bg-primary px-7 py-4
+      font-semibold text-white transition-all
+      duration-300 hover:-translate-y-1
+      hover:bg-primary-hover hover:shadow-lg;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center
+      gap-2 rounded-full border-2 border-primary
+      px-7 py-4 font-semibold text-primary
+      transition-all duration-300
+      hover:bg-primary hover:text-white;
+  }
+
+  .section-label {
+    @apply inline-flex items-center gap-2
+      rounded-full bg-surface px-4 py-2
+      text-xs font-semibold uppercase
+      tracking-wider text-primary;
+  }
+}
+
+/* ==========================================
+   ANIMAÇÕES
+========================================== */
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes rotate-slow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s ease-out both;
+}
+
+.animate-rotate-slow {
+  animation: rotate-slow 25s linear infinite;
+}
+
+/* ==========================================
+   REDUÇÃO DE MOVIMENTO
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+#mobile-sidebar ::-webkit-scrollbar {
+  width: 4px;
+}
+
+#mobile-sidebar ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#mobile-sidebar ::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 20px;
 }
