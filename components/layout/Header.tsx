@@ -27,14 +27,14 @@ const INSTAGRAM_URL = "https://www.instagram.com/institutosaracamilo/";
 
 const navigation = [
   { label: "Início", href: "/" },
-  { label: "Sobre nós", href: "/sobre-nos" },
-  { label: "Ensino", href: "/ensino" },
+  { label: "Sobre nós", href: "/#sobre-nos" },
+  { label: "Ensino", href: "/#ensino" },
   {
     label: "Proposta pedagógica",
-    href: "/proposta-pedagogica",
+    href: "/#proposta-pedagogica",
   },
-  { label: "Estrutura", href: "/nossa-estrutura" },
-  { label: "Contato", href: "/contato" },
+  { label: "Estrutura", href: "/#estrutura" },
+  { label: "Contato", href: "/#localizacao" },
 ];
 
 // ==========================================

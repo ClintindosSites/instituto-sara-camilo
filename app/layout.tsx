@@ -3,6 +3,7 @@ import { Fredoka, Poppins } from "next/font/google";
 
 import "./globals.css";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 
 // ==========================================
 // TIPOGRAFIA
@@ -100,6 +101,7 @@ export default function RootLayout({
       <body className={`${fredoka.variable} ${poppins.variable} antialiased`}>
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );
