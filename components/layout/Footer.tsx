@@ -478,26 +478,6 @@ export default function Footer() {
                 Política de Privacidade
               </Link>
             </nav>
-
-            {/* Créditos de desenvolvimento */}
-
-            <a
-              href="https://clintindossites.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex flex-wrap items-center justify-center gap-1.5 text-xs text-white/80"
-            >
-              <Code2 size={17} className="text-secondary" aria-hidden="true" />
-              Desenvolvido por
-              <span className="font-semibold text-secondary transition-colors group-hover:text-white">
-                Clintin dos Sites
-              </span>
-              <ArrowUpRight
-                size={13}
-                className="text-secondary"
-                aria-hidden="true"
-              />
-            </a>
           </div>
         </div>
       </div>
